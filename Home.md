@@ -13,6 +13,6 @@ With almost 5000 extensions in its library, it is a difficult task to choose how
 
 # VSCode & Git/Github
 
-
+# How to contribute
 
 
