@@ -6,10 +6,10 @@ With almost 5000 extensions in its library, it is a difficult task to choose how
 ## Essentials
 Extensions that you probably want to give a try, whatever langage you work on :
 
-Bracket pair colorizer
-Project Manager
-Bookmarks
-Git Lens
+* Bracket pair colorizer
+* Project Manager
+* Bookmarks
+* Git Lens
 
 ## Themes
 ## Miscellaneous
