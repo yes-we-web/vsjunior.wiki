@@ -24,7 +24,7 @@ Need to save and juggle between different whole projects? Project Manager got yo
 
 This is a great extension for when you need to save a line or a block of code that you need to change regularly.
 
-* Git Lens : 
+* [Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) : 
 
 
 For all your Git/GitHub needs! Adds many Git related options to VSCode.
