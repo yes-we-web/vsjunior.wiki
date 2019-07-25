@@ -6,7 +6,9 @@ With almost 5000 extensions in its library, it is a difficult task to choose how
 ## Essentials
 Extensions that you probably want to give a try, whatever langage you work on :
 
-* Bracket pair colorizer
+* Bracket pair colorizer : 
+![bracket](https://raw.githubusercontent.com/CoenraadS/BracketPair/master/images/example.png)
+Easy way to identify matching brackets with configurable colors. 
 * Project Manager
 * Bookmarks
 * Git Lens
