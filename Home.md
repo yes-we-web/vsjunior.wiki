@@ -41,4 +41,4 @@ For all your Git/GitHub needs! Adds many Git related options to VSCode.
 
 # How to contribute
 
-This wiki is in constant evolution. If you want to be able to help and edit it, get ahold of our team.
+This wiki is in constant evolution. If you want to be able to help and edit it, get ahold of [our team ](https://github.com/orgs/yes-we-web/teams/vsjunior).
