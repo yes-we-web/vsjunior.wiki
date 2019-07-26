@@ -6,6 +6,11 @@ With almost 5000 extensions in its library, it is a difficult task to choose how
 ## Essentials
 Extensions that you probably want to give a try, whatever langage you work on :
 
+* [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) :
+
+An extension that gives you tools to re-arrange your code and make it more appealing visually. Watch this [demo ](https://www.youtube.com/watch?v=h3PJjP0nE98&feature=youtu.be) if you want to have a taste of what's possible with this very complete extension. 
+
+
 * [Bracket pair colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer) : 
 
 ![bracket](https://raw.githubusercontent.com/CoenraadS/BracketPair/master/images/example.png)
